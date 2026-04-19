@@ -1,0 +1,26 @@
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Project Specific
+researches/
+__pycache__/
+*.pyc
+
+# IDEs
+.idea/
+.vscode/
+
+# Local configuration
+mcp_config.json
+storage_state.json
+
+# Audio and heavy files
+*.mp3
+*.wav
+*.zip
